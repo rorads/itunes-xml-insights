@@ -1,5 +1,7 @@
 # iTunes XML Insights
 
+Write-up: [iTunes Wrapped: Elasticsearch + XML + Claude MCP](https://rorads.com/writing/itunes-wrapped-elastic-claude-mcp/).
+
 Analyze your iTunes XML library data using Elasticsearch and Kibana to visualize your music listening habits.
 
 ## Overview
